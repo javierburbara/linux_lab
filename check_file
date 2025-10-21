@@ -1,0 +1,19 @@
+#!/bin/bash
+read -p "Enter filename: " file
+if [ ! -n "$file" ]; then
+  echo "Error: No filename entered."
+  exit 1
+fi
+
+if [ -f "$file" ]; then
+  echo "File found: $file"
+else
+  echo "File not found: $file"
+  read -p "Create it? (y/n): " ans
+  if [ "$ans" = "y" ]; then
+    touch "$file"
+    echo "Created: $file"
+  else
+    echo "No file created. Exiting."
+  fi
+fi
