@@ -8,4 +8,11 @@ if [ -f "$file" ]; then
   echo "File found: $file"
 else
   echo "File not found: $file"
+  read -p "Create it? (y/n): " ans
+  if [ "$ans" = "y" ]; then
+    touch "$file"
+    echo "Created: $file"
+  else
+    echo "No file created. Exiting."
+  fi
 fi
