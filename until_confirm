@@ -1,0 +1,5 @@
+#!/bin/bash
+input=""
+until [ "$input" = "YES" ]; do
+  read -p "Type YES to confirm: " input
+done
