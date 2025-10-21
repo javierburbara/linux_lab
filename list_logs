@@ -1,8 +1,12 @@
 #!/bin/bash
+count=0
 for file in logs/*.log; do
   if [ "$file" = "logs/*.log" ]; then
     echo "No .log files found in logs/."
+    count=0
     break
   fi
   echo "$file"
+  count=$((count+1))
 done
+echo "Total logs: $count"
