@@ -1,0 +1,8 @@
+#!/bin/bash
+for file in logs/*.log; do
+  if [ "$file" = "logs/*.log" ]; then
+    echo "No .log files found in logs/."
+    break
+  fi
+  echo "$file"
+done
