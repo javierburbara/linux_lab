@@ -1,0 +1,7 @@
+#!/bin/bash
+user="$USER"
+host="$HOSTNAME"
+date="$(date)"
+echo "User: $user"
+echo "Host: $host"
+echo "Date: $date"
