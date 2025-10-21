@@ -4,4 +4,8 @@ if ! [[ "$N" =~ ^[0-9]+$ ]] || [ "$N" -le 0 ]; then
   echo "Please enter a positive integer."
   exit 1
 fi
-echo "Starting countdown from $N..."
+while [ "$N" -gt 0 ]; do
+  echo "$N"
+  N=$((N-1))
+  sleep 1
+done
