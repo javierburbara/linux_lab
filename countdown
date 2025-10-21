@@ -9,3 +9,4 @@ while [ "$N" -gt 0 ]; do
   N=$((N-1))
   sleep 1
 done
+echo "Liftoff!"
