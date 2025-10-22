@@ -1,0 +1,3 @@
+#!/bin/bash
+show_date() { echo "Current date and time: $(date)"; }
+show_user() { echo "User: $USER"; echo "Host: $HOSTNAME"; }
