@@ -1,3 +1,5 @@
 #!/bin/bash
-show_date() { echo "Current date and time: $(date)"; }
-show_user() { echo "User: $USER"; echo "Host: $HOSTNAME"; }
+show_date()  { echo "Current date and time: $(date)"; }
+show_user()  { echo "User: $USER"; echo "Host: $HOSTNAME"; }
+show_uptime(){ uptime; }
+show_disk()  { df -h; }

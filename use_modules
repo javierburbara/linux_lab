@@ -1,4 +1,8 @@
 #!/bin/bash
 source ./lab_modules
+echo "== Date & User =="
 show_date
 show_user
+echo "== System =="
+show_uptime
+show_disk
