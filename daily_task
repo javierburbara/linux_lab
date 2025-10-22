@@ -2,3 +2,4 @@
 chmod +x "./lab_tools" "./system_report"
 ./lab_tools
 ./system_report
+echo "Task run by $USER on $(date)" >> summary.txt
