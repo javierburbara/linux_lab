@@ -1,0 +1,4 @@
+#!/bin/bash
+chmod +x "./lab_tools" "./system_report"
+./lab_tools
+./system_report
